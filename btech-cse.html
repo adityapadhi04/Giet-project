@@ -1,37 +1,690 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>B.Tech CSE — GIET Website Redesign</title>
+  <meta name="description"
+    content="Explore the B.Tech in Computer Science and Engineering programme at GIET University, Gunupur, Odisha — specialisations, year-by-year curriculum, labs, fees, admissions and career paths.">
+  <title>B.Tech in Computer Science and Engineering — GIET University</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@600;700&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="index.html" class="brand">GIET Redesign</a>
-      <nav aria-label="Primary navigation">
-        <ul class="nav-list">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="btech-cse.html" aria-current="page">B.Tech CSE</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
 
-  <main class="container main-content">
-    <h1>B.Tech in Computer Science &amp; Engineering</h1>
-    <p class="coming-soon">Programme details and curriculum overview coming soon.</p>
-    <p>Return to the <a href="index.html">Homepage</a>.</p>
+<body class="programme-page">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- 1, 2 & 3. Header + Breadcrumb + Shorter Campus Banner -->
+  <div class="hero-wrapper hero-wrapper-short">
+    <header id="site-header" class="site-header-bar" aria-label="Site header"></header>
+
+    <section class="hero hero-short" id="programme-banner" aria-labelledby="hero-heading">
+      <div class="hero-media-placeholder">
+        <img src="assets/hero-campus.jpg" alt="GIET University campus building with gardens and hills behind"
+          fetchpriority="high" decoding="async">
+      </div>
+
+      <div class="container hero-content-wrap">
+        <!-- 2. Breadcrumb -->
+        <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+          <ol class="breadcrumb-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#programmes">Programmes</a></li>
+            <li aria-current="page">B.Tech CSE</li>
+          </ol>
+        </nav>
+
+        <!-- 3. Banner Content -->
+        <div class="hero-content">
+          <p class="hero-eyebrow">Admissions Open 2027</p>
+          <h1 id="hero-heading" class="hero-title">
+            B.Tech in Computer Science and Engineering
+          </h1>
+          <p class="hero-summary">
+            Learn to build software, intelligent systems and data-driven products through projects, labs and industry
+            exposure.
+          </p>
+          <div class="hero-actions">
+            <a href="#apply" class="btn btn-accent">Apply Now</a>
+            <!-- [VERIFY: brochure PDF link] -->
+            <a href="#" class="btn btn-ghost-dark" data-verify="true" aria-disabled="true">Download brochure</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- In-page sticky navigation -->
+  <nav class="subnav-bar" aria-label="Page sections">
+    <div class="container">
+      <ul class="subnav-list">
+        <li><a href="#overview" class="subnav-link is-active">Overview</a></li>
+        <li><a href="#curriculum" class="subnav-link">Curriculum</a></li>
+        <li><a href="#fees" class="subnav-link">Fees</a></li>
+        <li><a href="#apply" class="subnav-link">Apply</a></li>
+        <li><a href="#faq" class="subnav-link">FAQ</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <!-- 4. At-a-glance strip -->
+    <section id="overview" class="section section-white" aria-labelledby="glance-heading">
+      <div class="container">
+        <div class="section-intro">
+          <p class="section-kicker">Programme overview</p>
+          <h2 id="glance-heading" class="section-heading">At a glance</h2>
+        </div>
+
+        <!-- [VERIFY: confirm duration, eligibility, intake, and entrance exam details] -->
+        <dl class="glance-grid">
+          <div class="glance-card">
+            <dt>Duration</dt>
+            <dd>4 years</dd>
+          </div>
+          <div class="glance-card">
+            <dt>Eligibility</dt>
+            <dd>To be updated</dd>
+          </div>
+          <div class="glance-card">
+            <dt>Intake</dt>
+            <dd>To be updated</dd>
+          </div>
+          <div class="glance-card">
+            <dt>Admission via</dt>
+            <dd>To be updated</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 5. Why choose this programme -->
+    <section class="section section-pale" aria-labelledby="why-heading">
+      <div class="container">
+        <div class="section-intro">
+          <p class="section-kicker">Key strengths</p>
+          <h2 id="why-heading" class="section-heading">Why choose this programme</h2>
+        </div>
+
+        <div class="grid-4">
+          <article class="card">
+            <div class="card-body">
+              <span class="card-tag">01</span>
+              <h3 class="card-title">Learn by building</h3>
+              <p class="card-text">Apply classroom theory directly to coding exercises and team software projects.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-body">
+              <span class="card-tag">02</span>
+              <h3 class="card-title">Modern specialisations</h3>
+              <p class="card-text">Explore focused tracks in AI and Machine Learning, Internet of Things, and Data
+                Science.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-body">
+              <span class="card-tag">03</span>
+              <h3 class="card-title">Strong labs and projects</h3>
+              <p class="card-text">Build practical skills through structured laboratory sessions and a final-year
+                project.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-body">
+              <span class="card-tag">04</span>
+              <h3 class="card-title">Career support</h3>
+              <p class="card-text">Prepare for industry roles or further study with training and placement guidance.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Specialisations -->
+    <section class="section section-white" aria-labelledby="specialisations-heading">
+      <div class="container">
+        <div class="section-intro">
+          <p class="section-kicker">Focus tracks</p>
+          <h2 id="specialisations-heading" class="section-heading">Specialisations</h2>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-body">
+              <span class="card-tag">Specialisation</span>
+              <h3 class="card-title">AI and Machine Learning</h3>
+              <p class="card-text">
+                Students learn how computers recognise patterns, make predictions, and power intelligent software.
+              </p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-body">
+              <span class="card-tag">Specialisation</span>
+              <h3 class="card-title">Internet of Things</h3>
+              <p class="card-text">
+                Students learn how sensors, connected devices, and networks collect data and work together.
+              </p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-body">
+              <span class="card-tag">Specialisation</span>
+              <h3 class="card-title">Data Science</h3>
+              <p class="card-text">
+                Students learn how to organise, analyse, and visualise data to support clear, evidence-based decisions.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. What you will study: Year 1 to Year 4 Tabs -->
+    <section id="curriculum" class="section section-pale" aria-labelledby="curriculum-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <p class="section-kicker">Curriculum outline</p>
+            <h2 id="curriculum-heading" class="section-heading">What you will study</h2>
+          </div>
+          <!-- [VERIFY: official syllabus] -->
+          <p class="verify-inline">Outline — official syllabus coming soon</p>
+        </div>
+
+        <div class="tabs-shell">
+          <div class="tablist" role="tablist" aria-label="Curriculum by year">
+            <button type="button" class="tab-btn" role="tab" id="tab-year-1" aria-selected="true"
+              aria-controls="panel-year-1">Year 1</button>
+            <button type="button" class="tab-btn" role="tab" id="tab-year-2" aria-selected="false"
+              aria-controls="panel-year-2" tabindex="-1">Year 2</button>
+            <button type="button" class="tab-btn" role="tab" id="tab-year-3" aria-selected="false"
+              aria-controls="panel-year-3" tabindex="-1">Year 3</button>
+            <button type="button" class="tab-btn" role="tab" id="tab-year-4" aria-selected="false"
+              aria-controls="panel-year-4" tabindex="-1">Year 4</button>
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-year-1" aria-labelledby="tab-year-1">
+            <h3>Year 1 — Foundations</h3>
+            <ul class="theme-list">
+              <li>Programming foundations and problem-solving</li>
+              <li>Engineering mathematics and computing basics</li>
+              <li>Introductory laboratory sessions</li>
+            </ul>
+            <!-- [VERIFY: official Year 1 syllabus] -->
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-year-2" aria-labelledby="tab-year-2" hidden>
+            <h3>Year 2 — Core Computer Science</h3>
+            <ul class="theme-list">
+              <li>Data structures and algorithms</li>
+              <li>Databases and data modelling</li>
+              <li>Core computing theory and software labs</li>
+            </ul>
+            <!-- [VERIFY: official Year 2 syllabus] -->
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-year-3" aria-labelledby="tab-year-3" hidden>
+            <h3>Year 3 — Systems, Engineering &amp; Electives</h3>
+            <ul class="theme-list">
+              <li>Operating systems and computer networks</li>
+              <li>Software engineering and team development</li>
+              <li>Departmental electives and mini-projects</li>
+            </ul>
+            <!-- [VERIFY: official Year 3 syllabus] -->
+          </div>
+
+          <div class="tab-panel" role="tabpanel" id="panel-year-4" aria-labelledby="tab-year-4" hidden>
+            <h3>Year 4 — Specialisation &amp; Final Project</h3>
+            <ul class="theme-list">
+              <li>Specialisation electives</li>
+              <li>Final-year project</li>
+              <li>Industry exposure and career preparation</li>
+            </ul>
+            <!-- [VERIFY: official Year 4 syllabus] -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Labs and facilities -->
+    <section class="section section-white" aria-labelledby="labs-heading">
+      <div class="container">
+        <div class="section-intro">
+          <p class="section-kicker">Campus infrastructure</p>
+          <h2 id="labs-heading" class="section-heading">Labs and facilities</h2>
+        </div>
+
+        <!-- [VERIFY: real lab names, equipment, software, and capacities from giet.edu] -->
+        <div class="grid-3">
+          <article class="card">
+            <div class="media-box media-landscape" role="img" aria-label="Placeholder image for Computing Lab 1">
+              <span>[Placeholder Image: Computing Lab 1]</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Computing Lab 1</h3>
+              <p class="card-text">Equipment, software, and capacity details will be updated soon.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="media-box media-landscape" role="img" aria-label="Placeholder image for Computing Lab 2">
+              <span>[Placeholder Image: Computing Lab 2]</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Computing Lab 2</h3>
+              <p class="card-text">Specialised hardware and project facility details will be updated soon.</p>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="media-box media-landscape" role="img" aria-label="Placeholder image for Computing Lab 3">
+              <span>[Placeholder Image: Computing Lab 3]</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Computing &amp; Research Facility</h3>
+              <p class="card-text">Campus computing and library access details will be updated soon.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Careers after this programme -->
+    <section class="section section-pale" aria-labelledby="careers-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <p class="section-kicker">Future pathways</p>
+            <h2 id="careers-heading" class="section-heading">Careers after this programme</h2>
+          </div>
+          <!-- [VERIFY: official placement records] -->
+          <p class="verify-inline">Official placement records coming soon</p>
+        </div>
+
+        <ul class="career-grid">
+          <li class="career-pill">Software Developer</li>
+          <li class="career-pill">Data Analyst</li>
+          <li class="career-pill">AI/ML Engineer</li>
+          <li class="career-pill">Cybersecurity Analyst</li>
+          <li class="career-pill">Cloud Engineer</li>
+          <li class="career-pill">Higher Studies</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 10. Fees and scholarships -->
+    <section id="fees" class="section section-white" aria-labelledby="fees-heading">
+      <div class="container">
+        <div class="section-intro">
+          <p class="section-kicker">Financial planning</p>
+          <h2 id="fees-heading" class="section-heading">Fees and scholarships</h2>
+        </div>
+
+        <!-- [VERIFY: official tuition, hostel/mess, and scholarship figures] -->
+        <dl class="fees-panel">
+          <div class="fee-item">
+            <dt>Tuition</dt>
+            <dd>To be updated</dd>
+          </div>
+          <div class="fee-item">
+            <dt>Hostel and mess</dt>
+            <dd>To be updated</dd>
+          </div>
+          <div class="fee-item">
+            <dt>Scholarships</dt>
+            <dd>To be updated</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 11. How to apply -->
+    <section id="apply" class="section section-pale" aria-labelledby="apply-heading">
+      <div class="container">
+        <div class="section-intro">
+          <p class="section-kicker">Admissions process</p>
+          <h2 id="apply-heading" class="section-heading">How to apply</h2>
+        </div>
+
+        <ol class="apply-steps-grid">
+          <li class="apply-step-card">
+            <span class="step-num">Step 1</span>
+            <h3>Choose programme</h3>
+            <p>Select B.Tech in Computer Science and Engineering.</p>
+          </li>
+          <li class="apply-step-card">
+            <span class="step-num">Step 2</span>
+            <h3>Register online<!-- [VERIFY: admission portal link] --></h3>
+            <p>Complete your applicant profile on the official admission portal.</p>
+          </li>
+          <li class="apply-step-card">
+            <span class="step-num">Step 3</span>
+            <h3>Take the entrance test or submit scores<!-- [VERIFY: GIETEE / exam details] --></h3>
+            <p>Appear for the entrance test or submit qualifying exam scores.</p>
+          </li>
+          <li class="apply-step-card">
+            <span class="step-num">Step 4</span>
+            <h3>Confirm your seat</h3>
+            <p>Complete document verification and seat confirmation formalities.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 12. FAQ -->
+    <section id="faq" class="section section-white" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-intro">
+          <p class="section-kicker">Common questions</p>
+          <h2 id="faq-heading" class="section-heading">Frequently asked questions</h2>
+        </div>
+
+        <!-- [VERIFY: official FAQ details from giet.edu] -->
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary class="faq-question">Who can apply?</summary>
+            <div class="faq-answer">
+              <p>Eligibility criteria, qualifying subjects, and minimum marks will be updated from official admission guidelines.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">What is the fee?</summary>
+            <div class="faq-answer">
+              <p>Tuition, hostel, mess, and other applicable fee details will be updated soon.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">Is hostel available?</summary>
+            <div class="faq-answer">
+              <p>Yes, GIET University has a residential campus with separate hostels for boys and girls. Room categories
+                and facility details will be updated soon.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">How do I apply?</summary>
+            <div class="faq-answer">
+              <p>Choose the programme, register on the official admission portal, take the entrance test or submit
+                qualifying scores, and confirm your seat.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">Are scholarships available?</summary>
+            <div class="faq-answer">
+              <p>Available scholarship schemes, eligibility criteria, and application timelines will be updated soon.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">What are the career options?</summary>
+            <div class="faq-answer">
+              <p>Pathways include Software Developer, Data Analyst, AI/ML Engineer, Cybersecurity Analyst, Cloud Engineer,
+                and Higher Studies. Official placement records will be updated soon.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. Final call-to-action band -->
+    <section id="final-cta" class="section section-dark cta-band" aria-labelledby="cta-heading">
+      <div class="container cta-band-inner">
+        <div>
+          <p class="section-kicker kicker-light">Admissions Open 2027</p>
+          <h2 id="cta-heading" class="section-heading heading-light">Ready to start your journey at GIET?</h2>
+        </div>
+        <div class="cta-band-actions">
+          <a href="#apply" class="btn btn-accent">Apply Now</a>
+          <a href="tel:+918118009999" class="btn btn-ghost-dark">Talk to admissions</a>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <footer class="site-footer">
+  <!-- Sticky mobile Apply Now bar -->
+  <div class="mobile-apply-bar" id="mobile-apply-bar" hidden>
+    <span class="mobile-apply-label">B.Tech CSE &middot; 2027</span>
+    <a href="#apply" class="btn btn-accent">Apply Now</a>
+  </div>
+
+  <!-- 14. Footer (same as homepage) -->
+  <footer id="footer-contact" class="footer-dark" aria-label="Site footer">
     <div class="container">
-      <p>&copy; 2026 GIET Website Redesign &middot; <a href="index.html">Home</a></p>
+      <div class="footer-main">
+        <div class="footer-info-col">
+          <!-- A. Brand block -->
+          <div class="footer-brand-block">
+            <p class="footer-wordmark">GIET University</p>
+            <p class="footer-tagline">Empowering minds. Building futures.</p>
+            <p class="footer-about">
+              GIET University is committed to academic excellence, innovation and holistic development.
+            </p>
+            <div class="footer-socials">
+              <a href="#" class="social-link" data-verify="true" aria-disabled="true"
+                aria-label="GIET University on Facebook">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5h1.6V4.9c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1V11H7.5v3h2.8v8h3.2z"/>
+                </svg>
+              </a>
+              <a href="#" class="social-link" data-verify="true" aria-disabled="true"
+                aria-label="GIET University on Instagram">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5"/>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                </svg>
+              </a>
+              <a href="#" class="social-link" data-verify="true" aria-disabled="true"
+                aria-label="GIET University on LinkedIn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5C4.14 3.5 3.25 4.39 3.25 5.5C3.25 6.6 4.14 7.5 5.25 7.5C6.35 7.5 7.25 6.6 7.25 5.5C7.25 4.39 6.35 3.5 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.16 8.22C14.37 8.22 13.48 9.2 13.02 9.93V8.5H9.65C9.7 9.48 9.65 19.5 9.65 19.5H13.02V13.36C13.02 13.02 13.05 12.69 13.15 12.45C13.42 11.78 14.03 11.09 15.07 11.09C16.41 11.09 17.06 12.11 17.06 13.6V19.5H20.44V13.02Z"/>
+                </svg>
+              </a>
+              <a href="#" class="social-link" data-verify="true" aria-disabled="true"
+                aria-label="GIET University on YouTube">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8ZM9.6 15.6V8.4L15.9 12l-6.3 3.6Z"/>
+                </svg>
+              </a>
+              <a href="#" class="social-link" data-verify="true" aria-disabled="true"
+                aria-label="GIET University on X">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M18.9 2H22l-6.77 7.74L23.2 22h-6.24l-4.88-6.39L6.49 22H3.38l7.24-8.28L1 2h6.4l4.41 5.83L18.9 2Zm-1.1 18h1.73L6.48 3.9H4.63L17.8 20Z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- B. Contact card -->
+          <div class="footer-contact-card">
+            <div class="contact-item">
+              <svg class="contact-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <a href="https://www.google.com/maps/search/?api=1&query=GIET+University%2C+Gobriguda%2C+Po-Kharling%2C+Gunupur%2C+Rayagada%2C+Odisha+-+765022"
+                target="_blank" rel="noopener noreferrer">GIET University, Gobriguda, Po-Kharling, Gunupur, Rayagada,
+                Odisha - 765022</a>
+            </div>
+
+            <p class="contact-card-label">Admissions help</p>
+
+            <div class="contact-item">
+              <svg class="contact-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+              </svg>
+              <a href="mailto:enquiry@giet.edu">enquiry@giet.edu</a>
+            </div>
+
+            <div class="contact-item">
+              <svg class="contact-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <a href="tel:+918118009999">+91 811 800 9999</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- C. Four link columns -->
+        <nav class="footer-nav" aria-label="Footer">
+          <div class="footer-group">
+            <h3 class="footer-col-heading">Explore</h3>
+            <button type="button" class="footer-acc-btn" aria-expanded="false" aria-controls="footer-panel-explore">
+              <span>Explore</span>
+              <span class="footer-acc-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"/>
+                </svg>
+              </span>
+            </button>
+            <div id="footer-panel-explore" class="footer-acc-panel">
+              <!-- [VERIFY: update "#" URLs across footer link groups] -->
+              <ul class="footer-links">
+                <li><a href="#" data-verify="true" aria-disabled="true">Home</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">About Us</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Programmes</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Admissions</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Placements</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Campus Life</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Research and Innovation</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Faculty</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Blogs</a></li>
+              </ul>
+              <p class="footer-subhead">More</p>
+              <ul class="footer-links">
+                <li><a href="#" data-verify="true" aria-disabled="true">IPFC Cell</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">IKS Event</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="footer-group">
+            <h3 class="footer-col-heading">Study</h3>
+            <button type="button" class="footer-acc-btn" aria-expanded="false" aria-controls="footer-panel-study">
+              <span>Study</span>
+              <span class="footer-acc-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"/>
+                </svg>
+              </span>
+            </button>
+            <div id="footer-panel-study" class="footer-acc-panel">
+              <ul class="footer-links">
+                <li><a href="#" data-verify="true" aria-disabled="true">Undergraduate Programmes</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Postgraduate Programmes</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">International Programmes</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Academic Calendar</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Examinations</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Student Resources</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Library</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="footer-group">
+            <h3 class="footer-col-heading">Campus life</h3>
+            <button type="button" class="footer-acc-btn" aria-expanded="false" aria-controls="footer-panel-campus">
+              <span>Campus life</span>
+              <span class="footer-acc-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"/>
+                </svg>
+              </span>
+            </button>
+            <div id="footer-panel-campus" class="footer-acc-panel">
+              <ul class="footer-links">
+                <li><a href="#" data-verify="true" aria-disabled="true">Clubs and Societies</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Sports and Fitness</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Hostel and Accommodation</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Student Support</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Events</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Gallery</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Alumni</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="footer-group">
+            <h3 class="footer-col-heading">Help</h3>
+            <button type="button" class="footer-acc-btn" aria-expanded="false" aria-controls="footer-panel-help">
+              <span>Help</span>
+              <span class="footer-acc-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"/>
+                </svg>
+              </span>
+            </button>
+            <div id="footer-panel-help" class="footer-acc-panel">
+              <ul class="footer-links">
+                <li><a href="#" data-verify="true" aria-disabled="true">Admissions Help</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Fee Information</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Scholarships</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">FAQs</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Downloads</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Grievance Redressal</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Careers</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Contact Us</a></li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+      </div>
+
+      <!-- 3 & 4. Bottom bar + Back to top -->
+      <div class="footer-bottom">
+        <div class="footer-bottom-meta">
+          <p class="footer-copyright">&copy; 2026 GIET University. All rights reserved.</p>
+          <ul class="footer-legal-list">
+            <li><a href="#" data-verify="true" aria-disabled="true">Privacy Policy</a></li>
+            <li><a href="#" data-verify="true" aria-disabled="true">Data Security</a></li>
+            <li><a href="#" data-verify="true" aria-disabled="true">Terms and Conditions</a></li>
+            <li><a href="#" data-verify="true" aria-disabled="true">Cookie Policy</a></li>
+            <li><a href="#" data-verify="true" aria-disabled="true">Consent</a></li>
+            <li><a href="#" data-verify="true" aria-disabled="true">Children's Data</a></li>
+            <li><a href="#" data-verify="true" aria-disabled="true">Accessibility</a></li>
+            <li><a href="#" data-verify="true" aria-disabled="true">Sitemap</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-bottom-actions">
+          <button type="button" class="back-to-top-btn" id="back-to-top" aria-label="Back to top">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="18 15 12 9 6 15"/>
+            </svg>
+          </button>
+        </div>
+      </div>
     </div>
   </footer>
 
-  <script src="js/script.js"></script>
+  <script src="js/nav-data.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/btech-cse.js"></script>
+  <script src="js/footer.js"></script>
 </body>
-</html>
 
+</html>

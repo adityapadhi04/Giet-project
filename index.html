@@ -5,6 +5,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>GIET University — Gunupur, Odisha</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@600;700&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -13,73 +18,13 @@
 
   <!-- 1 & 2. Header over Full-Width Hero -->
   <div class="hero-wrapper">
-    <header class="hero-header" aria-label="Site header">
-      <div class="container hero-header-inner">
-        <a href="index.html" class="hero-brand">GIET University</a>
-
-        <div class="header-boxes">
-          <nav class="header-box header-nav-box" aria-label="Primary sections">
-            <ul class="header-nav-list">
-              <li><a href="#admissions">Admissions</a></li>
-              <li><a href="#programmes">Programmes</a></li>
-              <li><a href="#placements">Placements</a></li>
-            </ul>
-          </nav>
-
-          <div class="header-box header-utility-box">
-            <!-- Expanding Inline Search Form -->
-            <form class="inline-search" id="header-search-form" role="search">
-              <button type="button" class="utility-btn" id="search-toggle" aria-expanded="false"
-                aria-label="Open search">
-                <span class="utility-icon" aria-hidden="true">&#128269;</span>
-                <span class="search-label">Search</span>
-              </button>
-              <input id="header-search-input" type="search" class="inline-search-input"
-                placeholder="Search programmes..." aria-label="Search GIET University">
-            </form>
-
-            <span class="utility-divider" aria-hidden="true"></span>
-
-            <button type="button" class="utility-btn" id="menu-toggle" aria-expanded="false"
-              aria-controls="site-menu-drawer">
-              <span class="utility-icon" aria-hidden="true">&#9776;</span>
-              <span>Menu</span>
-            </button>
-          </div>
-        </div>
-      </div>
-
-      <!-- Expandable Navigation Menu Drawer -->
-      <nav class="header-panel header-drawer" id="site-menu-drawer" aria-label="Full navigation menu" hidden>
-        <div class="container header-drawer-inner">
-          <div class="drawer-top">
-            <span class="drawer-label">Explore GIET University</span>
-            <button type="button" class="btn btn-ghost-dark" id="menu-close">Close</button>
-          </div>
-          <ul class="drawer-links">
-            <li><a href="#admissions">Admissions</a></li>
-            <li><a href="#programmes">Programmes</a></li>
-            <li><a href="btech-cse.html">B.Tech CSE</a></li>
-            <li><a href="#placements">Placements</a></li>
-            <li><a href="#news">Latest News</a></li>
-            <li><a href="#campus-life">Life at GIET</a></li>
-            <li><a href="#events">Events</a></li>
-            <li><a href="#explore">Explore GIET</a></li>
-            <li><a href="#footer-contact">Contact</a></li>
-          </ul>
-        </div>
-      </nav>
-    </header>
+    <header id="site-header" class="site-header-bar" aria-label="Site header"></header>
 
     <!-- 2. Full-Width Hero -->
     <section class="hero" aria-labelledby="hero-heading">
       <div class="hero-media-placeholder">
-        <img
-          src="assets/hero-campus.jpg"
-          alt="GIET University campus building with gardens and hills behind"
-          fetchpriority="high"
-          decoding="async"
-        >
+        <img src="assets/hero-campus.jpg" alt="GIET University campus building with gardens and hills behind"
+          fetchpriority="high" decoding="async">
       </div>
 
       <div class="container hero-content-wrap">
@@ -104,12 +49,9 @@
 
   <main id="main-content">
     <!-- Quick Help Strip -->
-    <section id="quick-help" class="quick-help-strip" aria-labelledby="quick-help-heading">
+    <section id="quick-help" class="quick-help-strip" aria-label="Quick links">
       <div class="container quick-help-inner">
-        <div class="quick-help-text">
-          <h2 id="quick-help-heading" class="quick-help-heading">What most families ask first</h2>
-          <p class="quick-help-note">Details: [VERIFY]</p>
-        </div>
+        <!-- [VERIFY: confirm fees, hostel, scholarships, and contact details] -->
         <div class="quick-help-buttons">
           <a href="#admissions" class="btn btn-outline-dark">Fees</a>
           <a href="#campus-life" class="btn btn-outline-dark">Hostel</a>
@@ -127,77 +69,64 @@
           <h2 id="programmes-heading" class="section-heading">Find the programme that fits you</h2>
         </div>
 
-        <form class="finder-panel" id="programme-finder-form" role="search" aria-label="Programme finder">
-          <fieldset class="finder-level-group">
-            <legend class="sr-only">Study level</legend>
-            <div class="level-pills">
-              <label class="level-pill">
-                <input type="radio" name="study-level" value="undergraduate" checked>
-                <span>Undergraduate</span>
-              </label>
-              <label class="level-pill">
-                <input type="radio" name="study-level" value="postgraduate">
-                <span>Postgraduate</span>
-              </label>
-            </div>
-          </fieldset>
-
-          <div class="finder-search-row">
-            <label for="programme-search-input" class="sr-only">Search programmes by keyword</label>
-            <input id="programme-search-input" type="search" class="finder-input"
-              placeholder="Search by course, e.g. B.Tech CSE, MBA, B.Pharm">
-            <button type="submit" class="btn btn-primary">Search Programmes</button>
+        <div class="finder-panel">
+          <div class="finder-tablist" role="tablist" aria-label="Programme levels">
+            <button type="button" class="finder-tab" role="tab" id="tab-undergraduate" data-level="undergraduate"
+              aria-selected="true" aria-controls="programme-panel" tabindex="0">Undergraduate</button>
+            <button type="button" class="finder-tab" role="tab" id="tab-postgraduate" data-level="postgraduate"
+              aria-selected="false" aria-controls="programme-panel" tabindex="-1">Postgraduate</button>
+            <button type="button" class="finder-tab" role="tab" id="tab-phd" data-level="phd"
+              aria-selected="false" aria-controls="programme-panel" tabindex="-1">Ph.D.</button>
+            <button type="button" class="finder-tab" role="tab" id="tab-diploma" data-level="diploma"
+              aria-selected="false" aria-controls="programme-panel" tabindex="-1">Diploma</button>
           </div>
-          <p class="finder-status" id="finder-status" aria-live="polite"></p>
-        </form>
 
-        <div class="grid-3">
-          <article class="card card-tall" data-level="undergraduate"
-            data-keywords="btech cse computer science engineering ai ml iot data science undergraduate">
-            <div class="media-box media-tall" role="img"
-              aria-label="Placeholder image for B.Tech Computer Science and Engineering">
-              <span>[Placeholder Image: Computing &amp; Engineering Lab]</span>
-            </div>
-            <div class="card-body">
-              <span class="card-tag">Undergraduate</span>
-              <h3 class="card-title">B.Tech Computer Science and Engineering</h3>
-              <p class="card-text">
-                Programming, AI, data and real projects, with specialisations including AI &amp; ML, IoT and Data
-                Science.
-              </p>
-              <a href="btech-cse.html" class="card-link">View programme</a>
-            </div>
-          </article>
-
-          <article class="card card-tall" data-level="undergraduate"
-            data-keywords="engineering agriculture pharmacy nursing bba bca undergraduate">
-            <div class="media-box media-tall" role="img" aria-label="Placeholder image for Undergraduate programmes">
-              <span>[Placeholder Image: Undergraduate Campus &amp; Labs]</span>
-            </div>
-            <div class="card-body">
-              <span class="card-tag">Undergraduate</span>
-              <h3 class="card-title">Undergraduate programmes</h3>
-              <p class="card-text">
-                Engineering, agriculture, pharmacy, nursing, BBA and BCA, all in one campus.
-              </p>
-              <a href="#admissions" class="card-link">Explore UG</a>
-            </div>
-          </article>
-
-          <article class="card card-tall" data-level="postgraduate" data-keywords="mba mtech postgraduate">
-            <div class="media-box media-tall" role="img" aria-label="Placeholder image for Postgraduate programmes">
-              <span>[Placeholder Image: Postgraduate Research &amp; Management]</span>
-            </div>
-            <div class="card-body">
-              <span class="card-tag">Postgraduate</span>
-              <h3 class="card-title">Postgraduate programmes</h3>
-              <p class="card-text">
-                MBA, M.Tech and more for the next step in your career.
-              </p>
-              <a href="#admissions" class="card-link">Explore PG</a>
-            </div>
-          </article>
+          <div class="school-filter-row">
+            <span class="school-filter-label" id="school-filter-label">Browse by school</span>
+            <div class="school-chips" id="school-chips" role="group" aria-labelledby="school-filter-label"></div>
+          </div>
         </div>
+
+        <div class="finder-tabpanel" id="programme-panel" role="tabpanel" aria-labelledby="tab-undergraduate">
+          <div class="finder-meta-bar">
+            <span class="count-badge" id="programme-count"></span>
+            <span class="sr-only" id="programme-live" aria-live="polite"></span>
+          </div>
+
+          <div class="programme-grid" id="programme-grid"></div>
+
+          <div class="finder-actions" id="programme-toggle-wrap" hidden>
+            <button type="button" class="finder-toggle-btn" id="programme-toggle" aria-expanded="false"
+              aria-controls="programme-grid"></button>
+          </div>
+
+          <div class="finder-empty" id="programme-empty" hidden>
+            <p class="finder-empty-text" id="programme-empty-text">
+              No programmes found for this school at the selected level.
+            </p>
+            <button type="button" class="btn btn-outline-dark" id="reset-school-filter">Show all schools</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Explore GIET -->
+    <section id="explore" class="section section-pale" aria-labelledby="explore-heading">
+      <div class="container">
+        <div class="section-intro explore-intro">
+          <p class="section-kicker">Campus walkthrough</p>
+          <h2 id="explore-heading" class="section-heading">Explore GIET</h2>
+          <p class="explore-lead">Walk through our campus from anywhere.</p>
+        </div>
+
+        <div
+          class="explore-slider"
+          id="explore-slider"
+          tabindex="0"
+          role="region"
+          aria-roledescription="carousel"
+          aria-label="Explore GIET campus highlights"
+        ></div>
       </div>
     </section>
 
@@ -209,21 +138,23 @@
             <p class="section-kicker">Campus updates</p>
             <h2 id="news-heading" class="section-heading">Latest news</h2>
           </div>
-          <a href="#news" class="btn btn-outline-dark">View all</a>
+          <!-- [VERIFY: link to official giet.edu/news] -->
+          <a href="#" class="btn btn-outline-dark" data-verify="true" aria-disabled="true">View all</a>
         </div>
 
         <div class="grid-4">
+          <!-- [VERIFY: real headlines, dates, tags, and summaries from giet.edu/news] -->
           <article class="card">
             <div class="media-box media-landscape" role="img" aria-label="Placeholder image for news item 1">
               <span>[Placeholder Image: News 1]</span>
             </div>
             <div class="card-body">
               <div class="meta-row">
-                <span class="meta-date">[VERIFY: date]</span>
-                <span class="pill-tag">[VERIFY: tag]</span>
+                <span class="meta-date">Date TBA</span>
+                <span class="pill-tag">Campus</span>
               </div>
-              <h3 class="card-title">[VERIFY: real headline, date and tag from giet.edu/news]</h3>
-              <p class="card-text">[VERIFY: summary from giet.edu/news]</p>
+              <h3 class="card-title">University news update coming soon</h3>
+              <p class="card-text">Official campus news and announcements will be added here shortly.</p>
             </div>
           </article>
 
@@ -233,11 +164,11 @@
             </div>
             <div class="card-body">
               <div class="meta-row">
-                <span class="meta-date">[VERIFY: date]</span>
-                <span class="pill-tag">[VERIFY: tag]</span>
+                <span class="meta-date">Date TBA</span>
+                <span class="pill-tag">Academics</span>
               </div>
-              <h3 class="card-title">[VERIFY: real headline, date and tag from giet.edu/news]</h3>
-              <p class="card-text">[VERIFY: summary from giet.edu/news]</p>
+              <h3 class="card-title">Academic update coming soon</h3>
+              <p class="card-text">Official seminar, workshop, and academic news will be added here shortly.</p>
             </div>
           </article>
 
@@ -247,11 +178,11 @@
             </div>
             <div class="card-body">
               <div class="meta-row">
-                <span class="meta-date">[VERIFY: date]</span>
-                <span class="pill-tag">[VERIFY: tag]</span>
+                <span class="meta-date">Date TBA</span>
+                <span class="pill-tag">Research</span>
               </div>
-              <h3 class="card-title">[VERIFY: real headline, date and tag from giet.edu/news]</h3>
-              <p class="card-text">[VERIFY: summary from giet.edu/news]</p>
+              <h3 class="card-title">Research update coming soon</h3>
+              <p class="card-text">Official research and faculty collaboration updates will be added here shortly.</p>
             </div>
           </article>
 
@@ -261,11 +192,11 @@
             </div>
             <div class="card-body">
               <div class="meta-row">
-                <span class="meta-date">[VERIFY: date]</span>
-                <span class="pill-tag">[VERIFY: tag]</span>
+                <span class="meta-date">Date TBA</span>
+                <span class="pill-tag">Admissions</span>
               </div>
-              <h3 class="card-title">[VERIFY: real headline, date and tag from giet.edu/news]</h3>
-              <p class="card-text">[VERIFY: summary from giet.edu/news]</p>
+              <h3 class="card-title">Admissions notice coming soon</h3>
+              <p class="card-text">Official admissions and outreach announcements will be added here shortly.</p>
             </div>
           </article>
         </div>
@@ -284,11 +215,12 @@
             <h2 id="admissions-heading" class="split-heading">Apply in four simple steps</h2>
             <ol class="steps-list">
               <li>Choose your programme</li>
-              <li>Register on the admission portal [VERIFY link]</li>
-              <li>Take the entrance test or submit your scores [VERIFY: GIETEE and exam details]</li>
+              <li>Register on the admission portal<!-- [VERIFY: portal link] --></li>
+              <li>Take the entrance test or submit your scores<!-- [VERIFY: GIETEE and exam details] --></li>
               <li>Confirm your seat</li>
             </ol>
-            <p class="split-note">Last dates and fees: [VERIFY]</p>
+            <!-- [VERIFY: last dates and fees] -->
+            <p class="split-note">Application dates and fee schedules will be updated soon.</p>
             <a href="#footer-contact" class="btn btn-accent">Start your application</a>
           </div>
         </div>
@@ -321,8 +253,9 @@
             </div>
             <div class="card-body">
               <h3 class="card-title">Live on campus</h3>
-              <p class="card-text">Residential campus with separate hostels for boys and girls. [VERIFY facilities]</p>
-              <a href="#footer-contact" class="card-link">Hostel details [VERIFY]</a>
+              <!-- [VERIFY: hostel facilities] -->
+              <p class="card-text">Residential campus with separate hostels for boys and girls.</p>
+              <a href="#footer-contact" class="card-link">Hostel details</a>
             </div>
           </article>
 
@@ -332,7 +265,8 @@
             </div>
             <div class="card-body">
               <h3 class="card-title">Grow beyond class</h3>
-              <p class="card-text">Clubs, sports and cultural events. [VERIFY clubs]</p>
+              <!-- [VERIFY: clubs list] -->
+              <p class="card-text">Clubs, sports and cultural events.</p>
               <a href="#events" class="card-link">See campus events</a>
             </div>
           </article>
@@ -343,11 +277,39 @@
             </div>
             <div class="card-body">
               <h3 class="card-title">Get career-ready</h3>
-              <p class="card-text">Training and a dedicated placement cell. [VERIFY]</p>
+              <!-- [VERIFY: placement cell details] -->
+              <p class="card-text">Training and a dedicated placement cell.</p>
               <a href="#placements" class="card-link">View placements</a>
             </div>
           </article>
         </div>
+      </div>
+    </section>
+
+    <!-- Alumni Section -->
+    <section id="alumni" class="section section-white section-alumni" aria-labelledby="alumni-heading">
+      <div class="container">
+        <div class="alumni-header-row">
+          <div class="alumni-intro-wrap">
+            <h2 id="alumni-heading" class="section-heading alumni-heading">GIETians making a global impact</h2>
+            <p class="alumni-intro">Our alumni lead at top companies and make a difference across the world.</p>
+          </div>
+          <div class="alumni-header-actions">
+            <!-- [VERIFY: link to full alumni directory] -->
+            <a href="#" class="card-link" data-verify="true" aria-disabled="true">View all alumni</a>
+            <div class="alumni-controls" aria-label="Alumni slider controls">
+              <button type="button" class="alumni-nav-btn" id="alumni-prev" aria-label="Previous alumni">
+                &#8592;
+              </button>
+              <button type="button" class="alumni-nav-btn" id="alumni-next" aria-label="Next alumni">
+                &#8594;
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="alumni-track" id="alumni-track" tabindex="0" role="region"
+          aria-label="GIET University alumni highlights. Use arrow keys or swipe to scroll."></div>
       </div>
     </section>
 
@@ -361,25 +323,26 @@
             <p class="split-text">
               From aptitude training to campus drives, the placement cell helps students prepare for their first job.
             </p>
+            <!-- [VERIFY: official figures from giet.edu placement-records page] -->
             <dl class="placement-stats">
               <div class="stat-box">
                 <dt>Highest package</dt>
-                <dd>[VERIFY]</dd>
+                <dd>To be updated</dd>
               </div>
               <div class="stat-box">
                 <dt>Average package</dt>
-                <dd>[VERIFY]</dd>
+                <dd>To be updated</dd>
               </div>
               <div class="stat-box">
                 <dt>Companies visiting</dt>
-                <dd>[VERIFY]</dd>
+                <dd>To be updated</dd>
               </div>
               <div class="stat-box">
                 <dt>Students placed</dt>
-                <dd>[VERIFY]</dd>
+                <dd>To be updated</dd>
               </div>
             </dl>
-            <p class="split-note">Figures from official placement-records page only: [VERIFY]</p>
+            <p class="split-note">Figures will be updated from the official placement records page.</p>
             <a href="#footer-contact" class="btn btn-accent">View placement records</a>
           </div>
           <div class="media-box split-media" role="img" aria-label="Placeholder image for Placements">
@@ -407,6 +370,7 @@
           </div>
         </div>
 
+        <!-- [VERIFY: real events, dates, venues, and descriptions from giet.edu] -->
         <div class="events-track" id="events-track" tabindex="0" role="region" aria-roledescription="carousel"
           aria-label="Upcoming university events. Use arrow keys or swipe to scroll.">
           <article class="card event-card">
@@ -414,9 +378,9 @@
               <span>[Placeholder Image: Event 1]</span>
             </div>
             <div class="card-body">
-              <span class="meta-date">[VERIFY: real date]</span>
-              <h3 class="card-title">[VERIFY: real events, dates and venues]</h3>
-              <p class="card-text">[VERIFY: venue and summary]</p>
+              <span class="meta-date">Date TBA</span>
+              <h3 class="card-title">Upcoming campus event</h3>
+              <p class="card-text">Venue and schedule details will be updated soon.</p>
             </div>
           </article>
 
@@ -425,9 +389,9 @@
               <span>[Placeholder Image: Event 2]</span>
             </div>
             <div class="card-body">
-              <span class="meta-date">[VERIFY: real date]</span>
-              <h3 class="card-title">[VERIFY: real events, dates and venues]</h3>
-              <p class="card-text">[VERIFY: venue and summary]</p>
+              <span class="meta-date">Date TBA</span>
+              <h3 class="card-title">Technical workshop</h3>
+              <p class="card-text">Venue and schedule details will be updated soon.</p>
             </div>
           </article>
 
@@ -436,9 +400,9 @@
               <span>[Placeholder Image: Event 3]</span>
             </div>
             <div class="card-body">
-              <span class="meta-date">[VERIFY: real date]</span>
-              <h3 class="card-title">[VERIFY: real events, dates and venues]</h3>
-              <p class="card-text">[VERIFY: venue and summary]</p>
+              <span class="meta-date">Date TBA</span>
+              <h3 class="card-title">Academic seminar</h3>
+              <p class="card-text">Venue and schedule details will be updated soon.</p>
             </div>
           </article>
 
@@ -447,9 +411,9 @@
               <span>[Placeholder Image: Event 4]</span>
             </div>
             <div class="card-body">
-              <span class="meta-date">[VERIFY: real date]</span>
-              <h3 class="card-title">[VERIFY: real events, dates and venues]</h3>
-              <p class="card-text">[VERIFY: venue and summary]</p>
+              <span class="meta-date">Date TBA</span>
+              <h3 class="card-title">Cultural showcase</h3>
+              <p class="card-text">Venue and schedule details will be updated soon.</p>
             </div>
           </article>
 
@@ -458,122 +422,255 @@
               <span>[Placeholder Image: Event 5]</span>
             </div>
             <div class="card-body">
-              <span class="meta-date">[VERIFY: real date]</span>
-              <h3 class="card-title">[VERIFY: real events, dates and venues]</h3>
-              <p class="card-text">[VERIFY: venue and summary]</p>
+              <span class="meta-date">Date TBA</span>
+              <h3 class="card-title">Campus drive &amp; orientation</h3>
+              <p class="card-text">Venue and schedule details will be updated soon.</p>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 9. "Explore GIET": Four Cards (Our schools, Library and labs, Research, Careers) -->
-    <section id="explore" class="section section-pale" aria-labelledby="explore-heading">
-      <div class="container">
-        <div class="section-intro">
-          <p class="section-kicker">Campus pillars</p>
-          <h2 id="explore-heading" class="section-heading">Explore GIET</h2>
+    <!-- Call-to-action band above footer -->
+    <section id="final-cta" class="section section-dark cta-band" aria-labelledby="cta-heading">
+      <div class="container cta-band-inner">
+        <div>
+          <p class="section-kicker kicker-light">Admissions Open 2027</p>
+          <h2 id="cta-heading" class="section-heading heading-light">Ready to start your journey at GIET?</h2>
         </div>
-
-        <div class="grid-4">
-          <article class="card">
-            <div class="media-box media-landscape" role="img" aria-label="Placeholder image for Our schools">
-              <span>[Placeholder Image: Our schools]</span>
-            </div>
-            <div class="card-body">
-              <h3 class="card-title">Our schools</h3>
-              <p class="card-text">[VERIFY: list of schools and departments from giet.edu]</p>
-              <a href="#programmes" class="card-link">Explore programmes</a>
-            </div>
-          </article>
-
-          <article class="card">
-            <div class="media-box media-landscape" role="img" aria-label="Placeholder image for Library and labs">
-              <span>[Placeholder Image: Library and labs]</span>
-            </div>
-            <div class="card-body">
-              <h3 class="card-title">Library and labs</h3>
-              <p class="card-text">[VERIFY: central library and laboratory facilities from giet.edu]</p>
-              <a href="#footer-contact" class="card-link">Details [VERIFY]</a>
-            </div>
-          </article>
-
-          <article class="card">
-            <div class="media-box media-landscape" role="img" aria-label="Placeholder image for Research">
-              <span>[Placeholder Image: Research]</span>
-            </div>
-            <div class="card-body">
-              <h3 class="card-title">Research</h3>
-              <p class="card-text">[VERIFY: research centres and academic initiatives from giet.edu]</p>
-              <a href="#footer-contact" class="card-link">Details [VERIFY]</a>
-            </div>
-          </article>
-
-          <article class="card">
-            <div class="media-box media-landscape" role="img" aria-label="Placeholder image for Careers">
-              <span>[Placeholder Image: Careers]</span>
-            </div>
-            <div class="card-body">
-              <h3 class="card-title">Careers</h3>
-              <p class="card-text">[VERIFY: career opportunities and recruitment details from giet.edu]</p>
-              <a href="#placements" class="card-link">View placements</a>
-            </div>
-          </article>
+        <div class="cta-band-actions">
+          <a href="#admissions" class="btn btn-accent">Apply Now</a>
+          <a href="tel:+918118009999" class="btn btn-ghost-dark">Talk to admissions</a>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- 10. Footer: Logo Placeholder + Three Link Columns, Contact Details Below -->
-  <footer id="footer-contact" class="footer-dark">
+  <!-- 10. Footer -->
+  <footer id="footer-contact" class="footer-dark" aria-label="Site footer">
     <div class="container">
-      <div class="footer-top">
-        <div class="footer-brand-col">
-          <div class="media-box footer-logo-box" role="img" aria-label="GIET University logo placeholder">
-            <span>[Placeholder Logo: GIET University]</span>
+      <div class="footer-main">
+        <div class="footer-info-col">
+          <!-- A. Brand block -->
+          <div class="footer-brand-block">
+            <p class="footer-wordmark">GIET University</p>
+            <p class="footer-tagline">Empowering minds. Building futures.</p>
+            <p class="footer-about">
+              GIET University is committed to academic excellence, innovation and holistic development.
+            </p>
+            <div class="footer-socials">
+              <a href="#" class="social-link" data-verify="true" aria-disabled="true"
+                aria-label="GIET University on Facebook">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5h1.6V4.9c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.4-4 4.1V11H7.5v3h2.8v8h3.2z"/>
+                </svg>
+              </a>
+              <a href="#" class="social-link" data-verify="true" aria-disabled="true"
+                aria-label="GIET University on Instagram">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5"/>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                </svg>
+              </a>
+              <a href="#" class="social-link" data-verify="true" aria-disabled="true"
+                aria-label="GIET University on LinkedIn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5C4.14 3.5 3.25 4.39 3.25 5.5C3.25 6.6 4.14 7.5 5.25 7.5C6.35 7.5 7.25 6.6 7.25 5.5C7.25 4.39 6.35 3.5 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.16 8.22C14.37 8.22 13.48 9.2 13.02 9.93V8.5H9.65C9.7 9.48 9.65 19.5 9.65 19.5H13.02V13.36C13.02 13.02 13.05 12.69 13.15 12.45C13.42 11.78 14.03 11.09 15.07 11.09C16.41 11.09 17.06 12.11 17.06 13.6V19.5H20.44V13.02Z"/>
+                </svg>
+              </a>
+              <a href="#" class="social-link" data-verify="true" aria-disabled="true"
+                aria-label="GIET University on YouTube">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8ZM9.6 15.6V8.4L15.9 12l-6.3 3.6Z"/>
+                </svg>
+              </a>
+              <a href="#" class="social-link" data-verify="true" aria-disabled="true"
+                aria-label="GIET University on X">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M18.9 2H22l-6.77 7.74L23.2 22h-6.24l-4.88-6.39L6.49 22H3.38l7.24-8.28L1 2h6.4l4.41 5.83L18.9 2Zm-1.1 18h1.73L6.48 3.9H4.63L17.8 20Z"/>
+                </svg>
+              </a>
+            </div>
           </div>
-          <p class="footer-about">
-            Established 1997; recognised as a university under the GIET University Act, 2018, Gunupur, Odisha.
-          </p>
+
+          <!-- B. Contact card -->
+          <div class="footer-contact-card">
+            <div class="contact-item">
+              <svg class="contact-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <a href="https://www.google.com/maps/search/?api=1&query=GIET+University%2C+Gobriguda%2C+Po-Kharling%2C+Gunupur%2C+Rayagada%2C+Odisha+-+765022"
+                target="_blank" rel="noopener noreferrer">GIET University, Gobriguda, Po-Kharling, Gunupur, Rayagada,
+                Odisha - 765022</a>
+            </div>
+
+            <p class="contact-card-label">Admissions help</p>
+
+            <div class="contact-item">
+              <svg class="contact-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+              </svg>
+              <a href="mailto:enquiry@giet.edu">enquiry@giet.edu</a>
+            </div>
+
+            <div class="contact-item">
+              <svg class="contact-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <a href="tel:+918118009999">+91 811 800 9999</a>
+            </div>
+          </div>
         </div>
 
-        <nav class="footer-col" aria-label="About and study links">
-          <h3 class="footer-heading">University &amp; Study</h3>
-          <ul class="footer-links">
-            <li><a href="#explore">About GIET</a></li>
-            <li><a href="#admissions">Admissions</a></li>
-            <li><a href="#programmes">Programmes</a></li>
-          </ul>
-        </nav>
+        <!-- C. Four link columns -->
+        <nav class="footer-nav" aria-label="Footer">
+          <div class="footer-group">
+            <h3 class="footer-col-heading">Explore</h3>
+            <button type="button" class="footer-acc-btn" aria-expanded="false" aria-controls="footer-panel-explore">
+              <span>Explore</span>
+              <span class="footer-acc-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"/>
+                </svg>
+              </span>
+            </button>
+            <div id="footer-panel-explore" class="footer-acc-panel">
+              <!-- [VERIFY: update "#" URLs across footer link groups] -->
+              <ul class="footer-links">
+                <li><a href="#" data-verify="true" aria-disabled="true">Home</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">About Us</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Programmes</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Admissions</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Placements</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Campus Life</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Research and Innovation</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Faculty</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Blogs</a></li>
+              </ul>
+              <p class="footer-subhead">More</p>
+              <ul class="footer-links">
+                <li><a href="#" data-verify="true" aria-disabled="true">IPFC Cell</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">IKS Event</a></li>
+              </ul>
+            </div>
+          </div>
 
-        <nav class="footer-col" aria-label="Campus and placement links">
-          <h3 class="footer-heading">Student Outcomes</h3>
-          <ul class="footer-links">
-            <li><a href="#placements">Placements</a></li>
-            <li><a href="#campus-life">Campus Life</a></li>
-          </ul>
-        </nav>
+          <div class="footer-group">
+            <h3 class="footer-col-heading">Study</h3>
+            <button type="button" class="footer-acc-btn" aria-expanded="false" aria-controls="footer-panel-study">
+              <span>Study</span>
+              <span class="footer-acc-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"/>
+                </svg>
+              </span>
+            </button>
+            <div id="footer-panel-study" class="footer-acc-panel">
+              <ul class="footer-links">
+                <li><a href="#" data-verify="true" aria-disabled="true">Undergraduate Programmes</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Postgraduate Programmes</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">International Programmes</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Academic Calendar</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Examinations</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Student Resources</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Library</a></li>
+              </ul>
+            </div>
+          </div>
 
-        <nav class="footer-col" aria-label="Contact and careers links">
-          <h3 class="footer-heading">Connect</h3>
-          <ul class="footer-links">
-            <li><a href="#footer-contact">Contact</a></li>
-            <li><a href="#explore">Careers</a></li>
-          </ul>
+          <div class="footer-group">
+            <h3 class="footer-col-heading">Campus life</h3>
+            <button type="button" class="footer-acc-btn" aria-expanded="false" aria-controls="footer-panel-campus">
+              <span>Campus life</span>
+              <span class="footer-acc-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"/>
+                </svg>
+              </span>
+            </button>
+            <div id="footer-panel-campus" class="footer-acc-panel">
+              <ul class="footer-links">
+                <li><a href="#" data-verify="true" aria-disabled="true">Clubs and Societies</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Sports and Fitness</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Hostel and Accommodation</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Student Support</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Events</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Gallery</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Alumni</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="footer-group">
+            <h3 class="footer-col-heading">Help</h3>
+            <button type="button" class="footer-acc-btn" aria-expanded="false" aria-controls="footer-panel-help">
+              <span>Help</span>
+              <span class="footer-acc-icon" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"/>
+                </svg>
+              </span>
+            </button>
+            <div id="footer-panel-help" class="footer-acc-panel">
+              <ul class="footer-links">
+                <li><a href="#" data-verify="true" aria-disabled="true">Admissions Help</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Fee Information</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Scholarships</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">FAQs</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Downloads</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Grievance Redressal</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Careers</a></li>
+                <li><a href="#" data-verify="true" aria-disabled="true">Contact Us</a></li>
+              </ul>
+            </div>
+          </div>
         </nav>
       </div>
 
-      <div class="footer-contact-bar">
-        <p><strong>Address:</strong> GIET University, Gunupur, Dist. Rayagada, Odisha, India, PIN 765022</p>
-        <p><strong>Website:</strong> <a href="https://www.giet.edu/" rel="noopener noreferrer">www.giet.edu</a> &middot;
-          <strong>Phone &amp; Email:</strong> [VERIFY]
-        </p>
-        <p class="footer-copy">&copy; 2026 GIET University Redesign (Draft)</p>
+      <!-- 3 & 4. Bottom bar + Back to top -->
+      <div class="footer-bottom">
+        <div class="footer-bottom-meta">
+          <p class="footer-copyright">&copy; 2026 GIET University. All rights reserved.</p>
+          <ul class="footer-legal-list">
+            <li><a href="#" data-verify="true" aria-disabled="true">Privacy Policy</a></li>
+            <li><a href="#" data-verify="true" aria-disabled="true">Data Security</a></li>
+            <li><a href="#" data-verify="true" aria-disabled="true">Terms and Conditions</a></li>
+            <li><a href="#" data-verify="true" aria-disabled="true">Cookie Policy</a></li>
+            <li><a href="#" data-verify="true" aria-disabled="true">Consent</a></li>
+            <li><a href="#" data-verify="true" aria-disabled="true">Children's Data</a></li>
+            <li><a href="#" data-verify="true" aria-disabled="true">Accessibility</a></li>
+            <li><a href="#" data-verify="true" aria-disabled="true">Sitemap</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-bottom-actions">
+          <button type="button" class="back-to-top-btn" id="back-to-top" aria-label="Back to top">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="18 15 12 9 6 15"/>
+            </svg>
+          </button>
+        </div>
       </div>
     </div>
   </footer>
 
+  <script src="js/nav-data.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/explore.js"></script>
   <script type="module" src="js/script.js"></script>
+  <script src="js/footer.js"></script>
 </body>
 
 </html>

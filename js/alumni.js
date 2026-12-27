@@ -1,0 +1,48 @@
+// GIET University — Alumni Section Data
+export const ALUMNI = [
+  {
+    name: "Mr. Ranjan Singh",
+    slug: "ranjan-singh",
+    batch: 2004,
+    role: "Associate Director",
+    company: "Simplilearn",
+    location: "Bangalore, India",
+    package: "",
+  },
+  {
+    name: "Ms. V. Anuradha",
+    slug: "v-anuradha",
+    batch: 2020,
+    role: "Junior Analyst, Performance Management",
+    company: "Deloitte",
+    location: "Bangalore, India",
+    package: "",
+  },
+  {
+    name: "Mr. Parashmani Das",
+    slug: "parashmani-das",
+    batch: 2008,
+    role: "Application Consultant",
+    company: "IBM",
+    location: "Hyderabad, India",
+    package: "",
+  },
+  {
+    name: "Abhaya Kumar Acharya",
+    slug: "abhaya-kumar-acharya",
+    batch: 2011,
+    role: "GIET Alumnus",
+    company: "TCS",
+    location: "London, United Kingdom",
+    package: "",
+  },
+  {
+    name: "Julen C Mohanty",
+    slug: "julen-c-mohanty",
+    batch: 1997,
+    role: "GIET Alumnus",
+    company: "Gallagher",
+    location: "Bangalore, India",
+    package: "",
+  },
+];
